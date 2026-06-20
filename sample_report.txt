@@ -1,0 +1,10 @@
+===== LOW STOCK REPORT =====
+
+
+| Product ID   | Name        | Quantity   | Price   | Category   |
+
+| P102         | Mouse       | 3          | 450.00  | Electronics|
+| P105         | Keyboard    | 2          | 700.00  | Electronics|
+
+
+Total Products in Inventory: 10
